@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test Surprise</title>
+</head>
+<body style="text-align:center; font-family:Arial; padding:50px;">
+
+  <h1>🎉 Hello My Love ❤️</h1>
+
+  <p id="msg" style="font-size:25px;"></p>
+
+  <script>
+    const messages = [
+      "Happy Birthday 🎂",
+      "I miss you 🥹",
+      "This is my first website surprise 💖"
+    ];
+
+    let i = 0;
+
+    function showMessage() {
+      if (i < messages.length) {
+        document.getElementById("msg").innerText = messages[i];
+        i++;
+        setTimeout(showMessage, 2000);
+      }
+    }
+
+    showMessage();
+  </script>
+
+</body>
+</html>
